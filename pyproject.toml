@@ -1,0 +1,10 @@
+[project]
+name = "corpusdedupe"
+version = "0.1.0"
+description = "Flag near-duplicate paragraphs in a text corpus using shingle hashes."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "rdezm" }]
+
+[project.scripts]
+corpusdedupe = "corpusdedupe.cli:main"
